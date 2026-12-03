@@ -1,0 +1,106 @@
+{
+  "split": "official_depth_train",
+  "n": 2754,
+  "eval_mode": true,
+  "augmentation": false,
+  "role": "train metrics only; not a Q0 gate",
+  "config_sha256": "d2c374c63abf2ec50e0eccdb50d10193fbb9b01f2f618dc89fd4a573f58c233f",
+  "param_counts": {
+    "b1": 49849701,
+    "t_multi": 63044902,
+    "rgb_encoder": 49454688,
+    "height_encoder": 11176512
+  },
+  "metrics": {
+    "b1": {
+      "energy": {
+        "mae": 35.53807531640248,
+        "dataset_pmae": 13.945001254371732,
+        "plate_pmae": 20.336563541415696
+      },
+      "fat": {
+        "mae": 2.9199416370143925,
+        "dataset_pmae": 22.992203913197596,
+        "plate_pmae": 100.24341175758593
+      },
+      "carb": {
+        "mae": 5.004738215714173,
+        "dataset_pmae": 25.882375595034397,
+        "plate_pmae": 59.13266219276365
+      },
+      "protein": {
+        "mae": 3.938852874658185,
+        "dataset_pmae": 21.76591548462844,
+        "plate_pmae": 36.00740822278411
+      },
+      "mass": {
+        "mae": 30.24790130271025,
+        "dataset_pmae": 13.872526830333385,
+        "plate_pmae": 15.169125989906277
+      }
+    },
+    "t_multi": {
+      "energy": {
+        "mae": 19.581192576740943,
+        "dataset_pmae": 7.683583103858107,
+        "plate_pmae": 10.896375631677538
+      },
+      "fat": {
+        "mae": 1.3650452847469827,
+        "dataset_pmae": 10.748639335730942,
+        "plate_pmae": 26.23634096522736
+      },
+      "carb": {
+        "mae": 2.243909454736598,
+        "dataset_pmae": 11.60454449473214,
+        "plate_pmae": 16.578262939191635
+      },
+      "protein": {
+        "mae": 1.5870400179603579,
+        "dataset_pmae": 8.769908397415337,
+        "plate_pmae": 17.76707914701528
+      },
+      "mass": {
+        "mae": 15.598296107931935,
+        "dataset_pmae": 7.153811403285092,
+        "plate_pmae": 9.832324313342296
+      }
+    }
+  },
+  "mae": {
+    "b1": {
+      "energy": 35.53807531640248,
+      "fat": 2.9199416370143925,
+      "carb": 5.004738215714173,
+      "protein": 3.938852874658185,
+      "mass": 30.24790130271025
+    },
+    "t_multi": {
+      "energy": 19.581192576740943,
+      "fat": 1.3650452847469827,
+      "carb": 2.243909454736598,
+      "protein": 1.5870400179603579,
+      "mass": 15.598296107931935
+    }
+  },
+  "dataset_pmae": {
+    "b1": {
+      "energy": 13.945001254371732,
+      "fat": 22.992203913197596,
+      "carb": 25.882375595034397,
+      "protein": 21.76591548462844,
+      "mass": 13.872526830333385
+    },
+    "t_multi": {
+      "energy": 7.683583103858107,
+      "fat": 10.748639335730942,
+      "carb": 11.60454449473214,
+      "protein": 8.769908397415337,
+      "mass": 7.153811403285092
+    }
+  },
+  "b1_checkpoint_sha256": "5f601221f302a6ec1ee7ab8beac9e37a2a41323ac152f8b438ea7a0162400965",
+  "t_multi_checkpoint_sha256": "d589fb77fbf120a6798be0ca88e40fb57d28fe3ecf0dafb1c38c34e823c1fbfd",
+  "yhat_is_predicted_product": true,
+  "distillation_started": false
+}

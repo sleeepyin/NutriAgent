@@ -1,0 +1,493 @@
+{
+  "split": "official_depth_test",
+  "n": 507,
+  "n_groups": 507,
+  "train_holdout_overlap": 0,
+  "eval_mode": true,
+  "augmentation": false,
+  "comparator": "this round's ConvNeXt-Small B1",
+  "config_sha256": "d2c374c63abf2ec50e0eccdb50d10193fbb9b01f2f618dc89fd4a573f58c233f",
+  "param_counts": {
+    "b1": 49849701,
+    "t_multi": 63044902,
+    "rgb_encoder": 49454688,
+    "height_encoder": 11176512
+  },
+  "metrics": {
+    "b1": {
+      "energy": {
+        "mae": 51.66608142406042,
+        "dataset_pmae": 20.224166406559668,
+        "plate_pmae": 28.816426571068355
+      },
+      "fat": {
+        "mae": 3.7318190021855533,
+        "dataset_pmae": 29.08516440814969,
+        "plate_pmae": 117.50486435448435
+      },
+      "carb": {
+        "mae": 6.292994410431479,
+        "dataset_pmae": 31.97075687462908,
+        "plate_pmae": 103.09144405575591
+      },
+      "protein": {
+        "mae": 5.716350840907948,
+        "dataset_pmae": 32.704752548376995,
+        "plate_pmae": 56.48588332535857
+      },
+      "mass": {
+        "mae": 34.445978608122005,
+        "dataset_pmae": 17.352361943402343,
+        "plate_pmae": 22.151793240055774
+      }
+    },
+    "t_multi": {
+      "energy": {
+        "mae": 40.948931277029075,
+        "dataset_pmae": 16.029046087705545,
+        "plate_pmae": 19.250444518474676
+      },
+      "fat": {
+        "mae": 2.7571500355347442,
+        "dataset_pmae": 21.488759780283818,
+        "plate_pmae": 37.695693632557244
+      },
+      "carb": {
+        "mae": 4.037916456938471,
+        "dataset_pmae": 20.51412044969417,
+        "plate_pmae": 33.701150771975634
+      },
+      "protein": {
+        "mae": 3.574072081700532,
+        "dataset_pmae": 20.448210103827815,
+        "plate_pmae": 34.805141100152014
+      },
+      "mass": {
+        "mae": 24.249170802604493,
+        "dataset_pmae": 12.215660741743648,
+        "plate_pmae": 24.04675848033788
+      }
+    }
+  },
+  "mae": {
+    "b1": {
+      "energy": 51.66608142406042,
+      "fat": 3.7318190021855533,
+      "carb": 6.292994410431479,
+      "protein": 5.716350840907948,
+      "mass": 34.445978608122005
+    },
+    "t_multi": {
+      "energy": 40.948931277029075,
+      "fat": 2.7571500355347442,
+      "carb": 4.037916456938471,
+      "protein": 3.574072081700532,
+      "mass": 24.249170802604493
+    }
+  },
+  "dataset_pmae": {
+    "b1": {
+      "energy": 20.224166406559668,
+      "fat": 29.08516440814969,
+      "carb": 31.97075687462908,
+      "protein": 32.704752548376995,
+      "mass": 17.352361943402343
+    },
+    "t_multi": {
+      "energy": 16.029046087705545,
+      "fat": 21.488759780283818,
+      "carb": 20.51412044969417,
+      "protein": 20.448210103827815,
+      "mass": 12.215660741743648
+    }
+  },
+  "contrasts": {
+    "t_multi": {
+      "energy": {
+        "mae": {
+          "lo": -14.789989036977515,
+          "hi": -6.406401239378701,
+          "mean_diff": -10.725473143489918,
+          "point_diff": -10.717150147031347,
+          "method": 40.948931277029075,
+          "baseline": 51.66608142406042,
+          "n_groups": 507,
+          "n_samples": 2000,
+          "seed": 20261125
+        },
+        "dataset_pmae": {
+          "lo": -5.8193857214476195,
+          "hi": -2.521396610858333,
+          "mean_diff": -4.200122755599677,
+          "point_diff": -4.195120318854123,
+          "method": 16.029046087705545,
+          "baseline": 20.224166406559668,
+          "n_groups": 507,
+          "n_samples": 2000,
+          "seed": 20261125
+        },
+        "plate_pmae": {
+          "lo": -12.367923400019396,
+          "hi": -6.915286949768126,
+          "mean_diff": -9.522348924242248,
+          "point_diff": -9.565982052593679,
+          "method": 19.250444518474676,
+          "baseline": 28.816426571068355,
+          "n_groups": 507,
+          "n_samples": 2000,
+          "seed": 20261125
+        }
+      },
+      "fat": {
+        "mae": {
+          "lo": -1.2817224757189942,
+          "hi": -0.6574567140612816,
+          "mean_diff": -0.9734140100814939,
+          "point_diff": -0.974668966650809,
+          "method": 2.7571500355347442,
+          "baseline": 3.7318190021855533,
+          "n_groups": 507,
+          "n_samples": 2000,
+          "seed": 20261125
+        },
+        "dataset_pmae": {
+          "lo": -10.168879851273758,
+          "hi": -5.021894206880137,
+          "mean_diff": -7.605118048210486,
+          "point_diff": -7.596404627865873,
+          "method": 21.488759780283818,
+          "baseline": 29.08516440814969,
+          "n_groups": 507,
+          "n_samples": 2000,
+          "seed": 20261125
+        },
+        "plate_pmae": {
+          "lo": -98.343746754069,
+          "hi": -62.591138492973386,
+          "mean_diff": -79.3398931771628,
+          "point_diff": -79.8091707219271,
+          "method": 37.695693632557244,
+          "baseline": 117.50486435448435,
+          "n_groups": 507,
+          "n_samples": 2000,
+          "seed": 20261125
+        }
+      },
+      "carb": {
+        "mae": {
+          "lo": -2.671420197455181,
+          "hi": -1.8535196786540489,
+          "mean_diff": -2.253945054557953,
+          "point_diff": -2.255077953493008,
+          "method": 4.037916456938471,
+          "baseline": 6.292994410431479,
+          "n_groups": 507,
+          "n_samples": 2000,
+          "seed": 20261125
+        },
+        "dataset_pmae": {
+          "lo": -13.45861014843586,
+          "hi": -9.483416765076141,
+          "mean_diff": -11.462693581691731,
+          "point_diff": -11.45663642493491,
+          "method": 20.51412044969417,
+          "baseline": 31.97075687462908,
+          "n_groups": 507,
+          "n_samples": 2000,
+          "seed": 20261125
+        },
+        "plate_pmae": {
+          "lo": -101.36471362329553,
+          "hi": -42.819457666157646,
+          "mean_diff": -69.75026917875951,
+          "point_diff": -69.39029328378028,
+          "method": 33.701150771975634,
+          "baseline": 103.09144405575591,
+          "n_groups": 507,
+          "n_samples": 2000,
+          "seed": 20261125
+        }
+      },
+      "protein": {
+        "mae": {
+          "lo": -2.6619981500031744,
+          "hi": -1.673992875653151,
+          "mean_diff": -2.1555197346585584,
+          "point_diff": -2.142278759207416,
+          "method": 3.574072081700532,
+          "baseline": 5.716350840907948,
+          "n_groups": 507,
+          "n_samples": 2000,
+          "seed": 20261125
+        },
+        "dataset_pmae": {
+          "lo": -14.960349341954794,
+          "hi": -9.653022584490301,
+          "mean_diff": -12.328726457673007,
+          "point_diff": -12.25654244454918,
+          "method": 20.448210103827815,
+          "baseline": 32.704752548376995,
+          "n_groups": 507,
+          "n_samples": 2000,
+          "seed": 20261125
+        },
+        "plate_pmae": {
+          "lo": -30.020547238933222,
+          "hi": -14.7614742293115,
+          "mean_diff": -21.71414571339287,
+          "point_diff": -21.680742225206558,
+          "method": 34.805141100152014,
+          "baseline": 56.48588332535857,
+          "n_groups": 507,
+          "n_samples": 2000,
+          "seed": 20261125
+        }
+      },
+      "mass": {
+        "mae": {
+          "lo": -12.975671636619454,
+          "hi": -7.8777854220416925,
+          "mean_diff": -10.245945310858119,
+          "point_diff": -10.196807805517512,
+          "method": 24.249170802604493,
+          "baseline": 34.445978608122005,
+          "n_groups": 507,
+          "n_samples": 2000,
+          "seed": 20261125
+        },
+        "dataset_pmae": {
+          "lo": -6.301314661347348,
+          "hi": -4.10774714067441,
+          "mean_diff": -5.155175942970316,
+          "point_diff": -5.1367012016586955,
+          "method": 12.215660741743648,
+          "baseline": 17.352361943402343,
+          "n_groups": 507,
+          "n_samples": 2000,
+          "seed": 20261125
+        },
+        "plate_pmae": {
+          "lo": -4.277441716090635,
+          "hi": 12.219795613523923,
+          "mean_diff": 1.749743497459393,
+          "point_diff": 1.8949652402821044,
+          "method": 24.04675848033788,
+          "baseline": 22.151793240055774,
+          "n_groups": 507,
+          "n_samples": 2000,
+          "seed": 20261125
+        }
+      }
+    }
+  },
+  "intervals": [
+    {
+      "model": "t_multi",
+      "nutrient": "energy",
+      "metric": "mae",
+      "lo": -14.789989036977515,
+      "hi": -6.406401239378701,
+      "below_zero": true
+    },
+    {
+      "model": "t_multi",
+      "nutrient": "energy",
+      "metric": "dataset_pmae",
+      "lo": -5.8193857214476195,
+      "hi": -2.521396610858333,
+      "below_zero": true
+    },
+    {
+      "model": "t_multi",
+      "nutrient": "energy",
+      "metric": "plate_pmae",
+      "lo": -12.367923400019396,
+      "hi": -6.915286949768126,
+      "below_zero": true
+    },
+    {
+      "model": "t_multi",
+      "nutrient": "fat",
+      "metric": "mae",
+      "lo": -1.2817224757189942,
+      "hi": -0.6574567140612816,
+      "below_zero": true
+    },
+    {
+      "model": "t_multi",
+      "nutrient": "fat",
+      "metric": "dataset_pmae",
+      "lo": -10.168879851273758,
+      "hi": -5.021894206880137,
+      "below_zero": true
+    },
+    {
+      "model": "t_multi",
+      "nutrient": "fat",
+      "metric": "plate_pmae",
+      "lo": -98.343746754069,
+      "hi": -62.591138492973386,
+      "below_zero": true
+    },
+    {
+      "model": "t_multi",
+      "nutrient": "carb",
+      "metric": "mae",
+      "lo": -2.671420197455181,
+      "hi": -1.8535196786540489,
+      "below_zero": true
+    },
+    {
+      "model": "t_multi",
+      "nutrient": "carb",
+      "metric": "dataset_pmae",
+      "lo": -13.45861014843586,
+      "hi": -9.483416765076141,
+      "below_zero": true
+    },
+    {
+      "model": "t_multi",
+      "nutrient": "carb",
+      "metric": "plate_pmae",
+      "lo": -101.36471362329553,
+      "hi": -42.819457666157646,
+      "below_zero": true
+    },
+    {
+      "model": "t_multi",
+      "nutrient": "protein",
+      "metric": "mae",
+      "lo": -2.6619981500031744,
+      "hi": -1.673992875653151,
+      "below_zero": true
+    },
+    {
+      "model": "t_multi",
+      "nutrient": "protein",
+      "metric": "dataset_pmae",
+      "lo": -14.960349341954794,
+      "hi": -9.653022584490301,
+      "below_zero": true
+    },
+    {
+      "model": "t_multi",
+      "nutrient": "protein",
+      "metric": "plate_pmae",
+      "lo": -30.020547238933222,
+      "hi": -14.7614742293115,
+      "below_zero": true
+    }
+  ],
+  "mass_intervals": [
+    {
+      "model": "t_multi",
+      "nutrient": "mass",
+      "metric": "mae",
+      "lo": -12.975671636619454,
+      "hi": -7.8777854220416925,
+      "below_zero": true,
+      "gating": false
+    },
+    {
+      "model": "t_multi",
+      "nutrient": "mass",
+      "metric": "dataset_pmae",
+      "lo": -6.301314661347348,
+      "hi": -4.10774714067441,
+      "below_zero": true,
+      "gating": false
+    },
+    {
+      "model": "t_multi",
+      "nutrient": "mass",
+      "metric": "plate_pmae",
+      "lo": -4.277441716090635,
+      "hi": 12.219795613523923,
+      "below_zero": false,
+      "gating": false
+    }
+  ],
+  "n_intervals": 12,
+  "n_intervals_below_zero": 12,
+  "absolute_gate": {
+    "energy_dataset_pmae": 16.029046087705545,
+    "energy_limit": 18.3073,
+    "energy_ok": true,
+    "mean5_dataset_pmae": 18.139159432651,
+    "mean5_limit": 21.4934,
+    "mean5_ok": true,
+    "dpf_energy_lo": -4.007743788720083,
+    "dpf_energy_hi": -0.3853992840389071,
+    "dpf_interval_ok": true,
+    "comparison": "strictly_below",
+    "components": {
+      "energy": 16.029046087705545,
+      "mass": 12.215660741743648,
+      "fat": 21.488759780283818,
+      "carb": 20.51412044969417,
+      "protein": 20.448210103827815
+    },
+    "pass": true
+  },
+  "dpf_energy_interval": {
+    "lo": -4.007743788720083,
+    "hi": -0.3853992840389071,
+    "mean_diff": -2.261747446083579,
+    "point_diff": -2.278267067537218,
+    "method": 16.029046087705545,
+    "baseline": 18.307313155242763,
+    "n_groups": 507,
+    "n_samples": 2000,
+    "seed": 20261125
+  },
+  "same_split_ruler": {
+    "dpf": {
+      "energy": 18.307313156895137,
+      "mass": 14.420885274392909,
+      "fat": 25.82697819256266,
+      "carb": 24.096208634074877,
+      "protein": 24.815433513324457,
+      "mean5": 21.49336375425001
+    },
+    "swin": {
+      "energy": 28.79650534572479,
+      "mass": 28.61204921703231,
+      "fat": 33.75791615866835,
+      "carb": 31.60867629064751,
+      "protein": 33.51690716907365,
+      "mean5": 31.25841083622932
+    },
+    "role": "recorded beside the gate; Swin is not a pass condition"
+  },
+  "ema_weights": true,
+  "relative_pass": true,
+  "verdict": "q0_pass_stop_wait_triste",
+  "failures": {
+    "relative_failures": [],
+    "relative_pass": true,
+    "absolute": {
+      "energy_dataset_pmae": 16.029046087705545,
+      "energy_limit": 18.3073,
+      "energy_ok": true,
+      "mean5_dataset_pmae": 18.139159432651,
+      "mean5_limit": 21.4934,
+      "mean5_ok": true,
+      "dpf_energy_lo": -4.007743788720083,
+      "dpf_energy_hi": -0.3853992840389071,
+      "dpf_interval_ok": true,
+      "comparison": "strictly_below",
+      "components": {
+        "energy": 16.029046087705545,
+        "mass": 12.215660741743648,
+        "fat": 21.488759780283818,
+        "carb": 20.51412044969417,
+        "protein": 20.448210103827815
+      },
+      "pass": true
+    }
+  },
+  "holdout_evaluated_once": true,
+  "distillation_started": false,
+  "b1_checkpoint_sha256": "5f601221f302a6ec1ee7ab8beac9e37a2a41323ac152f8b438ea7a0162400965",
+  "t_multi_checkpoint_sha256": "d589fb77fbf120a6798be0ca88e40fb57d28fe3ecf0dafb1c38c34e823c1fbfd"
+}

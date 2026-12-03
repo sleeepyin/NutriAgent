@@ -1,0 +1,141 @@
+writing frozen config and height cache
+cache 250/3261
+cache 500/3261
+cache 750/3261
+cache 1000/3261
+cache 1250/3261
+cache 1500/3261
+cache 1750/3261
+cache 2000/3261
+cache 2250/3261
+cache 2500/3261
+cache 2750/3261
+cache 3000/3261
+cache 3250/3261
+cache 3261/3261
+gpu memory MiB before training: {0: 21319, 1: 3}
+start b1 on physical GPU 1 (cuda:0)
+b1 epoch 1/60 loss 0.904968 lr_backbone 0.00002998 lr_head 0.00009993
+b1 epoch 2/60 loss 0.764500 lr_backbone 0.00002992 lr_head 0.00009973
+b1 epoch 3/60 loss 0.696506 lr_backbone 0.00002982 lr_head 0.00009938
+b1 epoch 4/60 loss 0.646781 lr_backbone 0.00002967 lr_head 0.00009891
+b1 epoch 5/60 loss 0.635550 lr_backbone 0.00002949 lr_head 0.00009830
+b1 epoch 6/60 loss 0.623000 lr_backbone 0.00002927 lr_head 0.00009755
+b1 epoch 7/60 loss 0.599331 lr_backbone 0.00002900 lr_head 0.00009668
+b1 epoch 8/60 loss 0.578612 lr_backbone 0.00002870 lr_head 0.00009568
+b1 epoch 9/60 loss 0.561085 lr_backbone 0.00002837 lr_head 0.00009455
+b1 epoch 10/60 loss 0.535951 lr_backbone 0.00002799 lr_head 0.00009330
+b1 epoch 11/60 loss 0.531001 lr_backbone 0.00002758 lr_head 0.00009193
+b1 epoch 12/60 loss 0.513551 lr_backbone 0.00002714 lr_head 0.00009045
+b1 epoch 13/60 loss 0.489710 lr_backbone 0.00002666 lr_head 0.00008886
+b1 epoch 14/60 loss 0.482808 lr_backbone 0.00002615 lr_head 0.00008716
+b1 epoch 15/60 loss 0.463223 lr_backbone 0.00002561 lr_head 0.00008536
+b1 epoch 16/60 loss 0.468600 lr_backbone 0.00002504 lr_head 0.00008346
+b1 epoch 17/60 loss 0.443523 lr_backbone 0.00002444 lr_head 0.00008147
+b1 epoch 18/60 loss 0.429697 lr_backbone 0.00002382 lr_head 0.00007939
+b1 epoch 19/60 loss 0.421367 lr_backbone 0.00002317 lr_head 0.00007723
+b1 epoch 20/60 loss 0.427373 lr_backbone 0.00002250 lr_head 0.00007500
+b1 epoch 21/60 loss 0.398862 lr_backbone 0.00002181 lr_head 0.00007270
+b1 epoch 22/60 loss 0.388970 lr_backbone 0.00002110 lr_head 0.00007034
+b1 epoch 23/60 loss 0.381534 lr_backbone 0.00002038 lr_head 0.00006792
+b1 epoch 24/60 loss 0.365336 lr_backbone 0.00001964 lr_head 0.00006545
+b1 epoch 25/60 loss 0.365322 lr_backbone 0.00001888 lr_head 0.00006294
+b1 epoch 26/60 loss 0.352615 lr_backbone 0.00001812 lr_head 0.00006040
+b1 epoch 27/60 loss 0.359547 lr_backbone 0.00001735 lr_head 0.00005782
+b1 epoch 28/60 loss 0.339629 lr_backbone 0.00001657 lr_head 0.00005523
+b1 epoch 29/60 loss 0.345032 lr_backbone 0.00001579 lr_head 0.00005262
+b1 epoch 30/60 loss 0.346078 lr_backbone 0.00001500 lr_head 0.00005000
+b1 epoch 31/60 loss 0.329976 lr_backbone 0.00001421 lr_head 0.00004738
+b1 epoch 32/60 loss 0.331965 lr_backbone 0.00001343 lr_head 0.00004477
+b1 epoch 33/60 loss 0.331212 lr_backbone 0.00001265 lr_head 0.00004218
+b1 epoch 34/60 loss 0.331023 lr_backbone 0.00001188 lr_head 0.00003960
+b1 epoch 35/60 loss 0.326148 lr_backbone 0.00001112 lr_head 0.00003706
+b1 epoch 36/60 loss 0.315600 lr_backbone 0.00001036 lr_head 0.00003455
+b1 epoch 37/60 loss 0.324886 lr_backbone 0.00000962 lr_head 0.00003208
+b1 epoch 38/60 loss 0.312852 lr_backbone 0.00000890 lr_head 0.00002966
+b1 epoch 39/60 loss 0.308179 lr_backbone 0.00000819 lr_head 0.00002730
+b1 epoch 40/60 loss 0.309243 lr_backbone 0.00000750 lr_head 0.00002500
+b1 epoch 41/60 loss 0.298117 lr_backbone 0.00000683 lr_head 0.00002277
+b1 epoch 42/60 loss 0.305345 lr_backbone 0.00000618 lr_head 0.00002061
+b1 epoch 43/60 loss 0.314305 lr_backbone 0.00000556 lr_head 0.00001853
+b1 epoch 44/60 loss 0.300603 lr_backbone 0.00000496 lr_head 0.00001654
+b1 epoch 45/60 loss 0.300600 lr_backbone 0.00000439 lr_head 0.00001464
+b1 epoch 46/60 loss 0.300133 lr_backbone 0.00000385 lr_head 0.00001284
+b1 epoch 47/60 loss 0.310929 lr_backbone 0.00000334 lr_head 0.00001114
+b1 epoch 48/60 loss 0.294968 lr_backbone 0.00000286 lr_head 0.00000955
+b1 epoch 49/60 loss 0.306816 lr_backbone 0.00000242 lr_head 0.00000807
+b1 epoch 50/60 loss 0.294238 lr_backbone 0.00000201 lr_head 0.00000670
+b1 epoch 51/60 loss 0.295784 lr_backbone 0.00000163 lr_head 0.00000545
+b1 epoch 52/60 loss 0.294527 lr_backbone 0.00000130 lr_head 0.00000432
+b1 epoch 53/60 loss 0.298029 lr_backbone 0.00000100 lr_head 0.00000332
+b1 epoch 54/60 loss 0.289564 lr_backbone 0.00000073 lr_head 0.00000245
+b1 epoch 55/60 loss 0.287158 lr_backbone 0.00000051 lr_head 0.00000170
+b1 epoch 56/60 loss 0.292636 lr_backbone 0.00000033 lr_head 0.00000109
+b1 epoch 57/60 loss 0.292199 lr_backbone 0.00000018 lr_head 0.00000062
+b1 epoch 58/60 loss 0.287533 lr_backbone 0.00000008 lr_head 0.00000027
+b1 epoch 59/60 loss 0.290883 lr_backbone 0.00000002 lr_head 0.00000007
+b1 epoch 60/60 loss 0.293401 lr_backbone 0.00000000 lr_head 0.00000000
+start t_multi on physical GPU 1 (cuda:0)
+initialized T_multi RGB encoder and regression heads from this round's B1
+t_multi epoch 1/60 loss 0.857469 lr_backbone 0.00002998 lr_head 0.00009993
+t_multi epoch 2/60 loss 0.477168 lr_backbone 0.00002992 lr_head 0.00009973
+t_multi epoch 3/60 loss 0.335714 lr_backbone 0.00002982 lr_head 0.00009938
+t_multi epoch 4/60 loss 0.316798 lr_backbone 0.00002967 lr_head 0.00009891
+t_multi epoch 5/60 loss 0.314339 lr_backbone 0.00002949 lr_head 0.00009830
+t_multi epoch 6/60 loss 0.282946 lr_backbone 0.00002927 lr_head 0.00009755
+t_multi epoch 7/60 loss 0.279416 lr_backbone 0.00002900 lr_head 0.00009668
+t_multi epoch 8/60 loss 0.271199 lr_backbone 0.00002870 lr_head 0.00009568
+t_multi epoch 9/60 loss 0.277757 lr_backbone 0.00002837 lr_head 0.00009455
+t_multi epoch 10/60 loss 0.263539 lr_backbone 0.00002799 lr_head 0.00009330
+t_multi epoch 11/60 loss 0.262589 lr_backbone 0.00002758 lr_head 0.00009193
+t_multi epoch 12/60 loss 0.260058 lr_backbone 0.00002714 lr_head 0.00009045
+t_multi epoch 13/60 loss 0.239792 lr_backbone 0.00002666 lr_head 0.00008886
+t_multi epoch 14/60 loss 0.227243 lr_backbone 0.00002615 lr_head 0.00008716
+t_multi epoch 15/60 loss 0.236435 lr_backbone 0.00002561 lr_head 0.00008536
+t_multi epoch 16/60 loss 0.245192 lr_backbone 0.00002504 lr_head 0.00008346
+t_multi epoch 17/60 loss 0.228464 lr_backbone 0.00002444 lr_head 0.00008147
+t_multi epoch 18/60 loss 0.264480 lr_backbone 0.00002382 lr_head 0.00007939
+t_multi epoch 19/60 loss 0.229412 lr_backbone 0.00002317 lr_head 0.00007723
+t_multi epoch 20/60 loss 0.221086 lr_backbone 0.00002250 lr_head 0.00007500
+t_multi epoch 21/60 loss 0.244636 lr_backbone 0.00002181 lr_head 0.00007270
+t_multi epoch 22/60 loss 0.217623 lr_backbone 0.00002110 lr_head 0.00007034
+t_multi epoch 23/60 loss 0.213044 lr_backbone 0.00002038 lr_head 0.00006792
+t_multi epoch 24/60 loss 0.214575 lr_backbone 0.00001964 lr_head 0.00006545
+t_multi epoch 25/60 loss 0.212733 lr_backbone 0.00001888 lr_head 0.00006294
+t_multi epoch 26/60 loss 0.204841 lr_backbone 0.00001812 lr_head 0.00006040
+t_multi epoch 27/60 loss 0.208446 lr_backbone 0.00001735 lr_head 0.00005782
+t_multi epoch 28/60 loss 0.202107 lr_backbone 0.00001657 lr_head 0.00005523
+t_multi epoch 29/60 loss 0.198942 lr_backbone 0.00001579 lr_head 0.00005262
+t_multi epoch 30/60 loss 0.202047 lr_backbone 0.00001500 lr_head 0.00005000
+t_multi epoch 31/60 loss 0.192907 lr_backbone 0.00001421 lr_head 0.00004738
+t_multi epoch 32/60 loss 0.191148 lr_backbone 0.00001343 lr_head 0.00004477
+t_multi epoch 33/60 loss 0.200101 lr_backbone 0.00001265 lr_head 0.00004218
+t_multi epoch 34/60 loss 0.187069 lr_backbone 0.00001188 lr_head 0.00003960
+t_multi epoch 35/60 loss 0.184924 lr_backbone 0.00001112 lr_head 0.00003706
+t_multi epoch 36/60 loss 0.182188 lr_backbone 0.00001036 lr_head 0.00003455
+t_multi epoch 37/60 loss 0.186848 lr_backbone 0.00000962 lr_head 0.00003208
+t_multi epoch 38/60 loss 0.178107 lr_backbone 0.00000890 lr_head 0.00002966
+t_multi epoch 39/60 loss 0.179908 lr_backbone 0.00000819 lr_head 0.00002730
+t_multi epoch 40/60 loss 0.175837 lr_backbone 0.00000750 lr_head 0.00002500
+t_multi epoch 41/60 loss 0.170827 lr_backbone 0.00000683 lr_head 0.00002277
+t_multi epoch 42/60 loss 0.171141 lr_backbone 0.00000618 lr_head 0.00002061
+t_multi epoch 43/60 loss 0.167154 lr_backbone 0.00000556 lr_head 0.00001853
+t_multi epoch 44/60 loss 0.177833 lr_backbone 0.00000496 lr_head 0.00001654
+t_multi epoch 45/60 loss 0.170175 lr_backbone 0.00000439 lr_head 0.00001464
+t_multi epoch 46/60 loss 0.170182 lr_backbone 0.00000385 lr_head 0.00001284
+t_multi epoch 47/60 loss 0.163801 lr_backbone 0.00000334 lr_head 0.00001114
+t_multi epoch 48/60 loss 0.173688 lr_backbone 0.00000286 lr_head 0.00000955
+t_multi epoch 49/60 loss 0.166638 lr_backbone 0.00000242 lr_head 0.00000807
+t_multi epoch 50/60 loss 0.156535 lr_backbone 0.00000201 lr_head 0.00000670
+t_multi epoch 51/60 loss 0.165049 lr_backbone 0.00000163 lr_head 0.00000545
+t_multi epoch 52/60 loss 0.169653 lr_backbone 0.00000130 lr_head 0.00000432
+t_multi epoch 53/60 loss 0.168992 lr_backbone 0.00000100 lr_head 0.00000332
+t_multi epoch 54/60 loss 0.164934 lr_backbone 0.00000073 lr_head 0.00000245
+t_multi epoch 55/60 loss 0.159631 lr_backbone 0.00000051 lr_head 0.00000170
+t_multi epoch 56/60 loss 0.156278 lr_backbone 0.00000033 lr_head 0.00000109
+t_multi epoch 57/60 loss 0.167518 lr_backbone 0.00000018 lr_head 0.00000062
+t_multi epoch 58/60 loss 0.164966 lr_backbone 0.00000008 lr_head 0.00000027
+t_multi epoch 59/60 loss 0.159231 lr_backbone 0.00000002 lr_head 0.00000007
+t_multi epoch 60/60 loss 0.151936 lr_backbone 0.00000000 lr_head 0.00000000
+train metrics recorded
+q0_pass_stop_wait_triste
