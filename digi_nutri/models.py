@@ -397,7 +397,7 @@ class TMulti(torch.nn.Module):
     def fuse(self, f_rgb: torch.Tensor, f_h: torch.Tensor) -> torch.Tensor:
         return f_rgb + self.gamma.view(1, 1, 1, 1) * self.cab(f_rgb, f_h)
 
-    def forward(
+    def encode(
         self,
         rgb: torch.Tensor,
         height: torch.Tensor,
@@ -407,6 +407,12 @@ class TMulti(torch.nn.Module):
         mask: torch.Tensor,
         ing_weights: torch.Tensor | None = None,
     ) -> dict[str, torch.Tensor]:
+        """Every intermediate the student step needs. forward() returns a subset.
+
+        The extra tensors are the pooled geometry and semantic features that
+        enter the mass head and the density head. Keeping one code path means
+        the distilled features are exactly the ones the teacher used.
+        """
         f_rgb = self.rgb_encoder(rgb)
         fused = self.fuse(f_rgb, self.height_encoder(height))
         tokens = self.encoder(name_ids, priors, ing_weights)
@@ -423,6 +429,28 @@ class TMulti(torch.nn.Module):
             "density": density,
             "yhat": mass * density,
             "delta_cal": built["delta_cal"],
+            "f_geo": f_geo,
+            "f_sem": f_ing,
+            "f_m": f_m,
+            "f_rho": f_rho,
+        }
+
+    def forward(
+        self,
+        rgb: torch.Tensor,
+        height: torch.Tensor,
+        height01: torch.Tensor,
+        name_ids: torch.Tensor,
+        priors: torch.Tensor,
+        mask: torch.Tensor,
+        ing_weights: torch.Tensor | None = None,
+    ) -> dict[str, torch.Tensor]:
+        encoded = self.encode(rgb, height, height01, name_ids, priors, mask, ing_weights)
+        return {
+            "mass": encoded["mass"],
+            "density": encoded["density"],
+            "yhat": encoded["yhat"],
+            "delta_cal": encoded["delta_cal"],
         }
 
 

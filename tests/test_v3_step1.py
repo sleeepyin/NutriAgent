@@ -306,10 +306,17 @@ class ProtocolTests(unittest.TestCase):
         )
         self.assertIsNone(holdout_block_reason(False, True))
 
-    def test_package_does_not_name_locked_methods(self):
+    def test_package_does_not_name_retired_v1_modules(self):
+        """v1 modules stay retired. The distilled students are unlocked now.
+
+        `L_distill`, `B2a`, `B2b` and `B3` were banned while distillation was
+        locked. docs/STATUS.md unlocked the student step after the v4 teacher
+        Q0 passed, so those names are legal now. The retired v1 modules stay
+        banned, and the old teacher checkpoints are never loaded by name.
+        """
         text = "\n".join(path.read_text() for path in Path("digi_nutri").glob("*.py"))
         text += "\n".join(path.read_text() for path in Path("scripts").glob("*.py"))
-        for banned in ("L_distill", "L_orth", "GOFF", "B2a", "B2b", "t_geo.pt", "t_ing.pt"):
+        for banned in ("L_orth", "GOFF", "t_geo.pt", "t_ing.pt", "DSDGF", "w_i = exp"):
             self.assertNotIn(banned, text)
 
 
