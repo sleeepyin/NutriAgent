@@ -1,0 +1,12 @@
+{
+  "path": "outputs/teacher_cache/train_targets.npz",
+  "n": 2754,
+  "teacher_checkpoint_sha256": "d589fb77fbf120a6798be0ca88e40fb57d28fe3ecf0dafb1c38c34e823c1fbfd",
+  "teacher_params": 63044902,
+  "aux_classes": 555,
+  "f_geo_dim": 768,
+  "f_sem_dim": 768,
+  "eval_mode": true,
+  "augmentation": false,
+  "ema_weights": true
+}

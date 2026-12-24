@@ -120,17 +120,38 @@ class StudentProtocolTests(unittest.TestCase):
         self.assertEqual(set(parts), {"task"})
 
     def test_distilled_loss_adds_every_declared_group(self):
-        loss_fn = StudentLoss([2.0, 4.0, 8.0, 16.0], 10.0)
+        loss_fn = StudentLoss([2.0, 4.0, 8.0, 16.0], 218.0)
         batch = _fake_batch()
-        with torch.no_grad():
-            output = self.models[sp.B3](batch["rgb"])
+        model = self.models[sp.B3]
+        model.train()
+        try:
+            output = model(batch["rgb"])
+        finally:
+            model.eval()
         total, parts = loss_fn(sp.B3, output, batch, batch["mass"], batch["nutrition"])
         self.assertEqual(set(parts), {"task", "mass", "geo", "density", "sem", "aux"})
-        self.assertGreater(float(total), float(total - total))
         plain, _ = loss_fn(sp.B0, output, batch, batch["mass"], batch["nutrition"])
         self.assertGreater(float(total), float(plain))
         for name in ("mass", "geo", "density", "sem", "aux"):
             self.assertGreater(parts[name], 0.0, name)
+        # The mass term is normalised by sigma_M, so it cannot swamp L_task.
+        self.assertLess(parts["mass"], 1.0)
+
+    def test_aux_head_is_dropped_at_test_time(self):
+        rgb = torch.randn(2, 3, 64, 64)
+        for kind in (sp.B2B, sp.B3):
+            model = self.models[kind]
+            model.train()
+            try:
+                with torch.no_grad():
+                    training_output = model(rgb)
+            finally:
+                model.eval()
+            self.assertIn("aux_logits", training_output, kind)
+            with torch.no_grad():
+                eval_output = model(rgb)
+            self.assertNotIn("aux_logits", eval_output, kind)
+            self.assertEqual(tuple(eval_output["yhat"].shape), (2, 4))
 
     def test_mixup_is_shared_and_rejects_depth(self):
         batch = _fake_batch(batch_size=4, seed=3)

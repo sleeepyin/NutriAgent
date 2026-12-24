@@ -135,7 +135,7 @@ class StudentNet(torch.nn.Module):
             "f_sem": f_sem,
             "pooled": pooled,
         }
-        if self.aux_head is not None:
+        if self.aux_head is not None and self.training:
             output["aux_logits"] = self.aux_head(pooled)
         return output
 

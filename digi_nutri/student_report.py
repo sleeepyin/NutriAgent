@@ -71,8 +71,8 @@ def write_report(root: Path) -> None:
     if holdout_path.exists():
         holdout = json.loads(holdout_path.read_text())
         q1 = holdout["q1"]
-        q2 = holdout["q2"]["q2"]
-        overall = holdout["q2"]["overall"]
+        q2 = holdout["q2"]
+        overall = holdout["overall"]
         lines.extend(
             [
                 "## Official holdout",

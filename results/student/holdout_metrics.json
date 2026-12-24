@@ -1,0 +1,1652 @@
+{
+  "split": "official_depth_test",
+  "n": 507,
+  "n_groups": 507,
+  "train_holdout_overlap": 0,
+  "eval_mode": true,
+  "augmentation": false,
+  "student_inputs": "single overhead RGB only; no depth, no ingredients, no USDA table",
+  "teacher_used_at_test_time": false,
+  "frozen_digest": "5c8dedf541d40f12b633b80dca780b141f8d5ef2769e24d4ef5db6082d614810",
+  "param_counts": {
+    "b0": 50687205,
+    "b2a": 50687205,
+    "b2b": 51114000,
+    "b3": 51114000
+  },
+  "metrics": {
+    "b0": {
+      "energy": {
+        "mae": 47.900292311121824,
+        "dataset_pmae": 18.750086244625535,
+        "plate_pmae": 27.005296356028406
+      },
+      "fat": {
+        "mae": 3.627985256275275,
+        "dataset_pmae": 28.275901802126786,
+        "plate_pmae": 106.87671429934767
+      },
+      "carb": {
+        "mae": 5.614070347226129,
+        "dataset_pmae": 28.521569612505747,
+        "plate_pmae": 85.66189164820695
+      },
+      "protein": {
+        "mae": 5.4772605491759965,
+        "dataset_pmae": 31.33685385821004,
+        "plate_pmae": 51.45244330664708
+      },
+      "mass": {
+        "mae": 29.064496226660186,
+        "dataset_pmae": 14.641408913513686,
+        "plate_pmae": 20.27919034100792
+      }
+    },
+    "b2a": {
+      "energy": {
+        "mae": 49.13057146363945,
+        "dataset_pmae": 19.23166660878783,
+        "plate_pmae": 27.029118886789
+      },
+      "fat": {
+        "mae": 3.763795517058033,
+        "dataset_pmae": 29.334383942034112,
+        "plate_pmae": 105.24254678754804
+      },
+      "carb": {
+        "mae": 5.931916237744471,
+        "dataset_pmae": 30.136345190967635,
+        "plate_pmae": 86.33105637106364
+      },
+      "protein": {
+        "mae": 5.426138085065156,
+        "dataset_pmae": 31.0443687422785,
+        "plate_pmae": 52.62238642651916
+      },
+      "mass": {
+        "mae": 29.027250437576626,
+        "dataset_pmae": 14.622646130769196,
+        "plate_pmae": 21.56554138601539
+      }
+    },
+    "b2b": {
+      "energy": {
+        "mae": 48.813857231428756,
+        "dataset_pmae": 19.107692017353614,
+        "plate_pmae": 26.819797645845938
+      },
+      "fat": {
+        "mae": 4.065008492243919,
+        "dataset_pmae": 31.68198678665723,
+        "plate_pmae": 125.12822195222594
+      },
+      "carb": {
+        "mae": 6.239067156113963,
+        "dataset_pmae": 31.69678632511712,
+        "plate_pmae": 96.84385114602149
+      },
+      "protein": {
+        "mae": 5.6266322827533335,
+        "dataset_pmae": 32.19144898722298,
+        "plate_pmae": 58.80571903885775
+      },
+      "mass": {
+        "mae": 29.659170347793097,
+        "dataset_pmae": 14.940979458617603,
+        "plate_pmae": 21.053674427414087
+      }
+    },
+    "b3": {
+      "energy": {
+        "mae": 48.902684368876486,
+        "dataset_pmae": 19.142462504289064,
+        "plate_pmae": 27.66126025678599
+      },
+      "fat": {
+        "mae": 3.84718478150336,
+        "dataset_pmae": 29.984305726784815,
+        "plate_pmae": 123.91024078765534
+      },
+      "carb": {
+        "mae": 6.436839753526761,
+        "dataset_pmae": 32.70154482575512,
+        "plate_pmae": 97.17181142758058
+      },
+      "protein": {
+        "mae": 5.716700182980591,
+        "dataset_pmae": 32.70675122661745,
+        "plate_pmae": 60.172803715355755
+      },
+      "mass": {
+        "mae": 27.89453754103807,
+        "dataset_pmae": 14.052035425168217,
+        "plate_pmae": 20.159527413517765
+      }
+    }
+  },
+  "mae": {
+    "b0": {
+      "energy": 47.900292311121824,
+      "fat": 3.627985256275275,
+      "carb": 5.614070347226129,
+      "protein": 5.4772605491759965,
+      "mass": 29.064496226660186
+    },
+    "b2a": {
+      "energy": 49.13057146363945,
+      "fat": 3.763795517058033,
+      "carb": 5.931916237744471,
+      "protein": 5.426138085065156,
+      "mass": 29.027250437576626
+    },
+    "b2b": {
+      "energy": 48.813857231428756,
+      "fat": 4.065008492243919,
+      "carb": 6.239067156113963,
+      "protein": 5.6266322827533335,
+      "mass": 29.659170347793097
+    },
+    "b3": {
+      "energy": 48.902684368876486,
+      "fat": 3.84718478150336,
+      "carb": 6.436839753526761,
+      "protein": 5.716700182980591,
+      "mass": 27.89453754103807
+    }
+  },
+  "dataset_pmae": {
+    "b0": {
+      "energy": 18.750086244625535,
+      "fat": 28.275901802126786,
+      "carb": 28.521569612505747,
+      "protein": 31.33685385821004,
+      "mass": 14.641408913513686
+    },
+    "b2a": {
+      "energy": 19.23166660878783,
+      "fat": 29.334383942034112,
+      "carb": 30.136345190967635,
+      "protein": 31.0443687422785,
+      "mass": 14.622646130769196
+    },
+    "b2b": {
+      "energy": 19.107692017353614,
+      "fat": 31.68198678665723,
+      "carb": 31.69678632511712,
+      "protein": 32.19144898722298,
+      "mass": 14.940979458617603
+    },
+    "b3": {
+      "energy": 19.142462504289064,
+      "fat": 29.984305726784815,
+      "carb": 32.70154482575512,
+      "protein": 32.70675122661745,
+      "mass": 14.052035425168217
+    }
+  },
+  "plate_pmae": {
+    "b0": {
+      "energy": 27.005296356028406,
+      "fat": 106.87671429934767,
+      "carb": 85.66189164820695,
+      "protein": 51.45244330664708,
+      "mass": 20.27919034100792
+    },
+    "b2a": {
+      "energy": 27.029118886789,
+      "fat": 105.24254678754804,
+      "carb": 86.33105637106364,
+      "protein": 52.62238642651916,
+      "mass": 21.56554138601539
+    },
+    "b2b": {
+      "energy": 26.819797645845938,
+      "fat": 125.12822195222594,
+      "carb": 96.84385114602149,
+      "protein": 58.80571903885775,
+      "mass": 21.053674427414087
+    },
+    "b3": {
+      "energy": 27.66126025678599,
+      "fat": 123.91024078765534,
+      "carb": 97.17181142758058,
+      "protein": 60.172803715355755,
+      "mass": 20.159527413517765
+    }
+  },
+  "contrasts": {
+    "b0": {
+      "energy": {
+        "mae": {
+          "lo": -0.8767638716589559,
+          "hi": 2.9166137240929983,
+          "mean_diff": 1.0078347488454644,
+          "point_diff": 1.002392057754662,
+          "method": 48.902684368876486,
+          "baseline": 47.900292311121824,
+          "n_groups": 507,
+          "n_samples": 2000,
+          "seed": 20261125
+        },
+        "dataset_pmae": {
+          "lo": -0.3407662250242797,
+          "hi": 1.1543921994811126,
+          "mean_diff": 0.3957906360988175,
+          "point_diff": 0.3923762596635285,
+          "method": 19.142462504289064,
+          "baseline": 18.750086244625535,
+          "n_groups": 507,
+          "n_samples": 2000,
+          "seed": 20261125
+        },
+        "plate_pmae": {
+          "lo": -1.331040692675204,
+          "hi": 2.423676902406461,
+          "mean_diff": 0.6458647248682005,
+          "point_diff": 0.6559639007575839,
+          "method": 27.66126025678599,
+          "baseline": 27.005296356028406,
+          "n_groups": 507,
+          "n_samples": 2000,
+          "seed": 20261125
+        }
+      },
+      "fat": {
+        "mae": {
+          "lo": 0.05775249252760036,
+          "hi": 0.3891829163839039,
+          "mean_diff": 0.21819108423016131,
+          "point_diff": 0.21919952522808517,
+          "method": 3.84718478150336,
+          "baseline": 3.627985256275275,
+          "n_groups": 507,
+          "n_samples": 2000,
+          "seed": 20261125
+        },
+        "dataset_pmae": {
+          "lo": 0.4486229883415094,
+          "hi": 2.988908413952247,
+          "mean_diff": 1.7014440750653212,
+          "point_diff": 1.708403924658029,
+          "method": 29.984305726784815,
+          "baseline": 28.275901802126786,
+          "n_groups": 507,
+          "n_samples": 2000,
+          "seed": 20261125
+        },
+        "plate_pmae": {
+          "lo": 5.374075325632571,
+          "hi": 30.816629740689724,
+          "mean_diff": 16.956260965642077,
+          "point_diff": 17.033526488307672,
+          "method": 123.91024078765534,
+          "baseline": 106.87671429934767,
+          "n_groups": 507,
+          "n_samples": 2000,
+          "seed": 20261125
+        }
+      },
+      "carb": {
+        "mae": {
+          "lo": 0.6055911981507891,
+          "hi": 1.04557737045896,
+          "mean_diff": 0.8225309645155577,
+          "point_diff": 0.8227694063006323,
+          "method": 6.436839753526761,
+          "baseline": 5.614070347226129,
+          "n_groups": 507,
+          "n_samples": 2000,
+          "seed": 20261125
+        },
+        "dataset_pmae": {
+          "lo": 3.1147054271274297,
+          "hi": 5.286012258676168,
+          "mean_diff": 4.182304664054895,
+          "point_diff": 4.179975213249374,
+          "method": 32.70154482575512,
+          "baseline": 28.521569612505747,
+          "n_groups": 507,
+          "n_samples": 2000,
+          "seed": 20261125
+        },
+        "plate_pmae": {
+          "lo": 3.8794667818251365,
+          "hi": 18.947152531847436,
+          "mean_diff": 11.583921429099776,
+          "point_diff": 11.509919779373632,
+          "method": 97.17181142758058,
+          "baseline": 85.66189164820695,
+          "n_groups": 507,
+          "n_samples": 2000,
+          "seed": 20261125
+        }
+      },
+      "protein": {
+        "mae": {
+          "lo": -0.02210274159605654,
+          "hi": 0.5048361463869169,
+          "mean_diff": 0.23785123757269624,
+          "point_diff": 0.23943963380459454,
+          "method": 5.716700182980591,
+          "baseline": 5.4772605491759965,
+          "n_groups": 507,
+          "n_samples": 2000,
+          "seed": 20261125
+        },
+        "dataset_pmae": {
+          "lo": -0.12615462961183715,
+          "hi": 2.962187634892731,
+          "mean_diff": 1.3690770833944623,
+          "point_diff": 1.3698973684074076,
+          "method": 32.70675122661745,
+          "baseline": 31.33685385821004,
+          "n_groups": 507,
+          "n_samples": 2000,
+          "seed": 20261125
+        },
+        "plate_pmae": {
+          "lo": 5.085611653642009,
+          "hi": 12.722641416309118,
+          "mean_diff": 8.692993977816084,
+          "point_diff": 8.720360408708672,
+          "method": 60.172803715355755,
+          "baseline": 51.45244330664708,
+          "n_groups": 507,
+          "n_samples": 2000,
+          "seed": 20261125
+        }
+      },
+      "mass": {
+        "mae": {
+          "lo": -2.52999282025363,
+          "hi": 0.19758292152794235,
+          "mean_diff": -1.1696146445965148,
+          "point_diff": -1.1699586856221167,
+          "method": 27.89453754103807,
+          "baseline": 29.064496226660186,
+          "n_groups": 507,
+          "n_samples": 2000,
+          "seed": 20261125
+        },
+        "dataset_pmae": {
+          "lo": -1.2762919271696702,
+          "hi": 0.10279634643817416,
+          "mean_diff": -0.5886539019676595,
+          "point_diff": -0.5893734883454691,
+          "method": 14.052035425168217,
+          "baseline": 14.641408913513686,
+          "n_groups": 507,
+          "n_samples": 2000,
+          "seed": 20261125
+        },
+        "plate_pmae": {
+          "lo": -1.5655506349429467,
+          "hi": 1.2341547608746335,
+          "mean_diff": -0.10983216709742419,
+          "point_diff": -0.11966292749015395,
+          "method": 20.159527413517765,
+          "baseline": 20.27919034100792,
+          "n_groups": 507,
+          "n_samples": 2000,
+          "seed": 20261125
+        }
+      }
+    },
+    "b2a": {
+      "energy": {
+        "mae": {
+          "lo": -2.0516120986570274,
+          "hi": 1.6905351740370569,
+          "mean_diff": -0.20898313858117945,
+          "point_diff": -0.22788709476296276,
+          "method": 48.902684368876486,
+          "baseline": 49.13057146363945,
+          "n_groups": 507,
+          "n_samples": 2000,
+          "seed": 20261125
+        },
+        "dataset_pmae": {
+          "lo": -0.769997343048114,
+          "hi": 0.6675470715859013,
+          "mean_diff": -0.08098543775001753,
+          "point_diff": -0.0892041044987657,
+          "method": 19.142462504289064,
+          "baseline": 19.23166660878783,
+          "n_groups": 507,
+          "n_samples": 2000,
+          "seed": 20261125
+        },
+        "plate_pmae": {
+          "lo": -1.378857697075601,
+          "hi": 2.498275659279105,
+          "mean_diff": 0.6193787527001515,
+          "point_diff": 0.6321413699969902,
+          "method": 27.66126025678599,
+          "baseline": 27.029118886789,
+          "n_groups": 507,
+          "n_samples": 2000,
+          "seed": 20261125
+        }
+      },
+      "fat": {
+        "mae": {
+          "lo": -0.050080626137713045,
+          "hi": 0.23184850014878458,
+          "mean_diff": 0.08445118916827299,
+          "point_diff": 0.08338926444532735,
+          "method": 3.84718478150336,
+          "baseline": 3.763795517058033,
+          "n_groups": 507,
+          "n_samples": 2000,
+          "seed": 20261125
+        },
+        "dataset_pmae": {
+          "lo": -0.39211031616438063,
+          "hi": 1.7853600446443858,
+          "mean_diff": 0.6587809328911914,
+          "point_diff": 0.6499217847507026,
+          "method": 29.984305726784815,
+          "baseline": 29.334383942034112,
+          "n_groups": 507,
+          "n_samples": 2000,
+          "seed": 20261125
+        },
+        "plate_pmae": {
+          "lo": 6.929139728003857,
+          "hi": 32.75980443887187,
+          "mean_diff": 18.587748177460153,
+          "point_diff": 18.667694000107304,
+          "method": 123.91024078765534,
+          "baseline": 105.24254678754804,
+          "n_groups": 507,
+          "n_samples": 2000,
+          "seed": 20261125
+        }
+      },
+      "carb": {
+        "mae": {
+          "lo": 0.33077129790250825,
+          "hi": 0.6789187220453345,
+          "mean_diff": 0.5056033516157276,
+          "point_diff": 0.5049235157822896,
+          "method": 6.436839753526761,
+          "baseline": 5.931916237744471,
+          "n_groups": 507,
+          "n_samples": 2000,
+          "seed": 20261125
+        },
+        "dataset_pmae": {
+          "lo": 1.6865910163910254,
+          "hi": 3.4628557454670794,
+          "mean_diff": 2.5722643801714424,
+          "point_diff": 2.5651996347874864,
+          "method": 32.70154482575512,
+          "baseline": 30.136345190967635,
+          "n_groups": 507,
+          "n_samples": 2000,
+          "seed": 20261125
+        },
+        "plate_pmae": {
+          "lo": 5.595333699641728,
+          "hi": 16.844689224231885,
+          "mean_diff": 10.909385833635707,
+          "point_diff": 10.84075505651694,
+          "method": 97.17181142758058,
+          "baseline": 86.33105637106364,
+          "n_groups": 507,
+          "n_samples": 2000,
+          "seed": 20261125
+        }
+      },
+      "protein": {
+        "mae": {
+          "lo": 0.0648200511803327,
+          "hi": 0.5197154216856158,
+          "mean_diff": 0.2866872626258188,
+          "point_diff": 0.2905620979154353,
+          "method": 5.716700182980591,
+          "baseline": 5.426138085065156,
+          "n_groups": 507,
+          "n_samples": 2000,
+          "seed": 20261125
+        },
+        "dataset_pmae": {
+          "lo": 0.36880304562236027,
+          "hi": 3.0017658743308444,
+          "mean_diff": 1.6464369931980862,
+          "point_diff": 1.6623824843389485,
+          "method": 32.70675122661745,
+          "baseline": 31.0443687422785,
+          "n_groups": 507,
+          "n_samples": 2000,
+          "seed": 20261125
+        },
+        "plate_pmae": {
+          "lo": 4.495996589309427,
+          "hi": 10.765047095971434,
+          "mean_diff": 7.500909749050048,
+          "point_diff": 7.550417288836599,
+          "method": 60.172803715355755,
+          "baseline": 52.62238642651916,
+          "n_groups": 507,
+          "n_samples": 2000,
+          "seed": 20261125
+        }
+      },
+      "mass": {
+        "mae": {
+          "lo": -2.233108223134862,
+          "hi": 0.043265317354343365,
+          "mean_diff": -1.1338437240748378,
+          "point_diff": -1.132712896538557,
+          "method": 27.89453754103807,
+          "baseline": 29.027250437576626,
+          "n_groups": 507,
+          "n_samples": 2000,
+          "seed": 20261125
+        },
+        "dataset_pmae": {
+          "lo": -1.126466372240632,
+          "hi": 0.022352126569286257,
+          "mean_diff": -0.5706071808947891,
+          "point_diff": -0.5706107056009788,
+          "method": 14.052035425168217,
+          "baseline": 14.622646130769196,
+          "n_groups": 507,
+          "n_samples": 2000,
+          "seed": 20261125
+        },
+        "plate_pmae": {
+          "lo": -5.354811024398181,
+          "hi": 0.9906552938924855,
+          "mean_diff": -1.3877831425175906,
+          "point_diff": -1.4060139724976253,
+          "method": 20.159527413517765,
+          "baseline": 21.56554138601539,
+          "n_groups": 507,
+          "n_samples": 2000,
+          "seed": 20261125
+        }
+      }
+    },
+    "b2b": {
+      "energy": {
+        "mae": {
+          "lo": -1.5363570521196206,
+          "hi": 1.9147346085071546,
+          "mean_diff": 0.11876821821367026,
+          "point_diff": 0.08882713744772985,
+          "method": 48.902684368876486,
+          "baseline": 48.813857231428756,
+          "n_groups": 507,
+          "n_samples": 2000,
+          "seed": 20261125
+        },
+        "dataset_pmae": {
+          "lo": -0.6096884611811277,
+          "hi": 0.7369505695628048,
+          "mean_diff": 0.04659613349837579,
+          "point_diff": 0.03477048693545015,
+          "method": 19.142462504289064,
+          "baseline": 19.107692017353614,
+          "n_groups": 507,
+          "n_samples": 2000,
+          "seed": 20261125
+        },
+        "plate_pmae": {
+          "lo": -0.6708624294419977,
+          "hi": 2.3183721379897326,
+          "mean_diff": 0.8459108123668068,
+          "point_diff": 0.8414626109400523,
+          "method": 27.66126025678599,
+          "baseline": 26.819797645845938,
+          "n_groups": 507,
+          "n_samples": 2000,
+          "seed": 20261125
+        }
+      },
+      "fat": {
+        "mae": {
+          "lo": -0.3540233536784609,
+          "hi": -0.09038688759590474,
+          "mean_diff": -0.21910743189395548,
+          "point_diff": -0.21782371074055895,
+          "method": 3.84718478150336,
+          "baseline": 4.065008492243919,
+          "n_groups": 507,
+          "n_samples": 2000,
+          "seed": 20261125
+        },
+        "dataset_pmae": {
+          "lo": -2.760059381439224,
+          "hi": -0.7201682822612822,
+          "mean_diff": -1.7096635057493454,
+          "point_diff": -1.6976810598724157,
+          "method": 29.984305726784815,
+          "baseline": 31.68198678665723,
+          "n_groups": 507,
+          "n_samples": 2000,
+          "seed": 20261125
+        },
+        "plate_pmae": {
+          "lo": -13.379220712907125,
+          "hi": 13.740392010879424,
+          "mean_diff": -1.3837194359094218,
+          "point_diff": -1.2179811645706025,
+          "method": 123.91024078765534,
+          "baseline": 125.12822195222594,
+          "n_groups": 507,
+          "n_samples": 2000,
+          "seed": 20261125
+        }
+      },
+      "carb": {
+        "mae": {
+          "lo": 0.04167958552640509,
+          "hi": 0.35569209170305477,
+          "mean_diff": 0.19804644263791987,
+          "point_diff": 0.19777259741279796,
+          "method": 6.436839753526761,
+          "baseline": 6.239067156113963,
+          "n_groups": 507,
+          "n_samples": 2000,
+          "seed": 20261125
+        },
+        "dataset_pmae": {
+          "lo": 0.2115405369856263,
+          "hi": 1.8092269318309533,
+          "mean_diff": 1.0074984410696814,
+          "point_diff": 1.004758500638001,
+          "method": 32.70154482575512,
+          "baseline": 31.69678632511712,
+          "n_groups": 507,
+          "n_samples": 2000,
+          "seed": 20261125
+        },
+        "plate_pmae": {
+          "lo": -4.331492299329264,
+          "hi": 5.3027772966052975,
+          "mean_diff": 0.36352518937461886,
+          "point_diff": 0.3279602815590863,
+          "method": 97.17181142758058,
+          "baseline": 96.84385114602149,
+          "n_groups": 507,
+          "n_samples": 2000,
+          "seed": 20261125
+        }
+      },
+      "protein": {
+        "mae": {
+          "lo": -0.06223452222074006,
+          "hi": 0.2382076429222901,
+          "mean_diff": 0.09045929575897638,
+          "point_diff": 0.09006790022725752,
+          "method": 5.716700182980591,
+          "baseline": 5.6266322827533335,
+          "n_groups": 507,
+          "n_samples": 2000,
+          "seed": 20261125
+        },
+        "dataset_pmae": {
+          "lo": -0.3543799542903237,
+          "hi": 1.352171920511941,
+          "mean_diff": 0.5164813464429205,
+          "point_diff": 0.5153022393944724,
+          "method": 32.70675122661745,
+          "baseline": 32.19144898722298,
+          "n_groups": 507,
+          "n_samples": 2000,
+          "seed": 20261125
+        },
+        "plate_pmae": {
+          "lo": -1.4417159170355487,
+          "hi": 4.331822523662121,
+          "mean_diff": 1.3013045261704035,
+          "point_diff": 1.3670846764980027,
+          "method": 60.172803715355755,
+          "baseline": 58.80571903885775,
+          "n_groups": 507,
+          "n_samples": 2000,
+          "seed": 20261125
+        }
+      },
+      "mass": {
+        "mae": {
+          "lo": -3.0186741879882186,
+          "hi": -0.5467227805468325,
+          "mean_diff": -1.7706695713585492,
+          "point_diff": -1.7646328067550279,
+          "method": 27.89453754103807,
+          "baseline": 29.659170347793097,
+          "n_groups": 507,
+          "n_samples": 2000,
+          "seed": 20261125
+        },
+        "dataset_pmae": {
+          "lo": -1.4707720930747064,
+          "hi": -0.281452351832127,
+          "mean_diff": -0.8902375419892419,
+          "point_diff": -0.8889440334493859,
+          "method": 14.052035425168217,
+          "baseline": 14.940979458617603,
+          "n_groups": 507,
+          "n_samples": 2000,
+          "seed": 20261125
+        },
+        "plate_pmae": {
+          "lo": -1.9087776930565232,
+          "hi": 0.17156443329834123,
+          "mean_diff": -0.8875711885467353,
+          "point_diff": -0.8941470138963226,
+          "method": 20.159527413517765,
+          "baseline": 21.053674427414087,
+          "n_groups": 507,
+          "n_samples": 2000,
+          "seed": 20261125
+        }
+      }
+    }
+  },
+  "intervals": [
+    {
+      "comparator": "b0",
+      "nutrient": "energy",
+      "metric": "mae",
+      "lo": -0.8767638716589559,
+      "hi": 2.9166137240929983,
+      "below_zero": false
+    },
+    {
+      "comparator": "b0",
+      "nutrient": "energy",
+      "metric": "dataset_pmae",
+      "lo": -0.3407662250242797,
+      "hi": 1.1543921994811126,
+      "below_zero": false
+    },
+    {
+      "comparator": "b0",
+      "nutrient": "energy",
+      "metric": "plate_pmae",
+      "lo": -1.331040692675204,
+      "hi": 2.423676902406461,
+      "below_zero": false
+    },
+    {
+      "comparator": "b0",
+      "nutrient": "fat",
+      "metric": "mae",
+      "lo": 0.05775249252760036,
+      "hi": 0.3891829163839039,
+      "below_zero": false
+    },
+    {
+      "comparator": "b0",
+      "nutrient": "fat",
+      "metric": "dataset_pmae",
+      "lo": 0.4486229883415094,
+      "hi": 2.988908413952247,
+      "below_zero": false
+    },
+    {
+      "comparator": "b0",
+      "nutrient": "fat",
+      "metric": "plate_pmae",
+      "lo": 5.374075325632571,
+      "hi": 30.816629740689724,
+      "below_zero": false
+    },
+    {
+      "comparator": "b0",
+      "nutrient": "carb",
+      "metric": "mae",
+      "lo": 0.6055911981507891,
+      "hi": 1.04557737045896,
+      "below_zero": false
+    },
+    {
+      "comparator": "b0",
+      "nutrient": "carb",
+      "metric": "dataset_pmae",
+      "lo": 3.1147054271274297,
+      "hi": 5.286012258676168,
+      "below_zero": false
+    },
+    {
+      "comparator": "b0",
+      "nutrient": "carb",
+      "metric": "plate_pmae",
+      "lo": 3.8794667818251365,
+      "hi": 18.947152531847436,
+      "below_zero": false
+    },
+    {
+      "comparator": "b0",
+      "nutrient": "protein",
+      "metric": "mae",
+      "lo": -0.02210274159605654,
+      "hi": 0.5048361463869169,
+      "below_zero": false
+    },
+    {
+      "comparator": "b0",
+      "nutrient": "protein",
+      "metric": "dataset_pmae",
+      "lo": -0.12615462961183715,
+      "hi": 2.962187634892731,
+      "below_zero": false
+    },
+    {
+      "comparator": "b0",
+      "nutrient": "protein",
+      "metric": "plate_pmae",
+      "lo": 5.085611653642009,
+      "hi": 12.722641416309118,
+      "below_zero": false
+    },
+    {
+      "comparator": "b2a",
+      "nutrient": "energy",
+      "metric": "mae",
+      "lo": -2.0516120986570274,
+      "hi": 1.6905351740370569,
+      "below_zero": false
+    },
+    {
+      "comparator": "b2a",
+      "nutrient": "energy",
+      "metric": "dataset_pmae",
+      "lo": -0.769997343048114,
+      "hi": 0.6675470715859013,
+      "below_zero": false
+    },
+    {
+      "comparator": "b2a",
+      "nutrient": "energy",
+      "metric": "plate_pmae",
+      "lo": -1.378857697075601,
+      "hi": 2.498275659279105,
+      "below_zero": false
+    },
+    {
+      "comparator": "b2a",
+      "nutrient": "fat",
+      "metric": "mae",
+      "lo": -0.050080626137713045,
+      "hi": 0.23184850014878458,
+      "below_zero": false
+    },
+    {
+      "comparator": "b2a",
+      "nutrient": "fat",
+      "metric": "dataset_pmae",
+      "lo": -0.39211031616438063,
+      "hi": 1.7853600446443858,
+      "below_zero": false
+    },
+    {
+      "comparator": "b2a",
+      "nutrient": "fat",
+      "metric": "plate_pmae",
+      "lo": 6.929139728003857,
+      "hi": 32.75980443887187,
+      "below_zero": false
+    },
+    {
+      "comparator": "b2a",
+      "nutrient": "carb",
+      "metric": "mae",
+      "lo": 0.33077129790250825,
+      "hi": 0.6789187220453345,
+      "below_zero": false
+    },
+    {
+      "comparator": "b2a",
+      "nutrient": "carb",
+      "metric": "dataset_pmae",
+      "lo": 1.6865910163910254,
+      "hi": 3.4628557454670794,
+      "below_zero": false
+    },
+    {
+      "comparator": "b2a",
+      "nutrient": "carb",
+      "metric": "plate_pmae",
+      "lo": 5.595333699641728,
+      "hi": 16.844689224231885,
+      "below_zero": false
+    },
+    {
+      "comparator": "b2a",
+      "nutrient": "protein",
+      "metric": "mae",
+      "lo": 0.0648200511803327,
+      "hi": 0.5197154216856158,
+      "below_zero": false
+    },
+    {
+      "comparator": "b2a",
+      "nutrient": "protein",
+      "metric": "dataset_pmae",
+      "lo": 0.36880304562236027,
+      "hi": 3.0017658743308444,
+      "below_zero": false
+    },
+    {
+      "comparator": "b2a",
+      "nutrient": "protein",
+      "metric": "plate_pmae",
+      "lo": 4.495996589309427,
+      "hi": 10.765047095971434,
+      "below_zero": false
+    },
+    {
+      "comparator": "b2b",
+      "nutrient": "energy",
+      "metric": "mae",
+      "lo": -1.5363570521196206,
+      "hi": 1.9147346085071546,
+      "below_zero": false
+    },
+    {
+      "comparator": "b2b",
+      "nutrient": "energy",
+      "metric": "dataset_pmae",
+      "lo": -0.6096884611811277,
+      "hi": 0.7369505695628048,
+      "below_zero": false
+    },
+    {
+      "comparator": "b2b",
+      "nutrient": "energy",
+      "metric": "plate_pmae",
+      "lo": -0.6708624294419977,
+      "hi": 2.3183721379897326,
+      "below_zero": false
+    },
+    {
+      "comparator": "b2b",
+      "nutrient": "fat",
+      "metric": "mae",
+      "lo": -0.3540233536784609,
+      "hi": -0.09038688759590474,
+      "below_zero": true
+    },
+    {
+      "comparator": "b2b",
+      "nutrient": "fat",
+      "metric": "dataset_pmae",
+      "lo": -2.760059381439224,
+      "hi": -0.7201682822612822,
+      "below_zero": true
+    },
+    {
+      "comparator": "b2b",
+      "nutrient": "fat",
+      "metric": "plate_pmae",
+      "lo": -13.379220712907125,
+      "hi": 13.740392010879424,
+      "below_zero": false
+    },
+    {
+      "comparator": "b2b",
+      "nutrient": "carb",
+      "metric": "mae",
+      "lo": 0.04167958552640509,
+      "hi": 0.35569209170305477,
+      "below_zero": false
+    },
+    {
+      "comparator": "b2b",
+      "nutrient": "carb",
+      "metric": "dataset_pmae",
+      "lo": 0.2115405369856263,
+      "hi": 1.8092269318309533,
+      "below_zero": false
+    },
+    {
+      "comparator": "b2b",
+      "nutrient": "carb",
+      "metric": "plate_pmae",
+      "lo": -4.331492299329264,
+      "hi": 5.3027772966052975,
+      "below_zero": false
+    },
+    {
+      "comparator": "b2b",
+      "nutrient": "protein",
+      "metric": "mae",
+      "lo": -0.06223452222074006,
+      "hi": 0.2382076429222901,
+      "below_zero": false
+    },
+    {
+      "comparator": "b2b",
+      "nutrient": "protein",
+      "metric": "dataset_pmae",
+      "lo": -0.3543799542903237,
+      "hi": 1.352171920511941,
+      "below_zero": false
+    },
+    {
+      "comparator": "b2b",
+      "nutrient": "protein",
+      "metric": "plate_pmae",
+      "lo": -1.4417159170355487,
+      "hi": 4.331822523662121,
+      "below_zero": false
+    }
+  ],
+  "mass_intervals": {
+    "b0": {
+      "mae": {
+        "lo": -2.52999282025363,
+        "hi": 0.19758292152794235,
+        "below_zero": false
+      },
+      "dataset_pmae": {
+        "lo": -1.2762919271696702,
+        "hi": 0.10279634643817416,
+        "below_zero": false
+      },
+      "plate_pmae": {
+        "lo": -1.5655506349429467,
+        "hi": 1.2341547608746335,
+        "below_zero": false
+      }
+    },
+    "b2a": {
+      "mae": {
+        "lo": -2.233108223134862,
+        "hi": 0.043265317354343365,
+        "below_zero": false
+      },
+      "dataset_pmae": {
+        "lo": -1.126466372240632,
+        "hi": 0.022352126569286257,
+        "below_zero": false
+      },
+      "plate_pmae": {
+        "lo": -5.354811024398181,
+        "hi": 0.9906552938924855,
+        "below_zero": false
+      }
+    },
+    "b2b": {
+      "mae": {
+        "lo": -3.0186741879882186,
+        "hi": -0.5467227805468325,
+        "below_zero": true
+      },
+      "dataset_pmae": {
+        "lo": -1.4707720930747064,
+        "hi": -0.281452351832127,
+        "below_zero": true
+      },
+      "plate_pmae": {
+        "lo": -1.9087776930565232,
+        "hi": 0.17156443329834123,
+        "below_zero": false
+      }
+    }
+  },
+  "q1": {
+    "gate": {
+      "comparator": "b3 - b0",
+      "intervals": [
+        {
+          "nutrient": "energy",
+          "metric": "mae",
+          "lo": -0.8767638716589559,
+          "hi": 2.9166137240929983,
+          "below_zero": false
+        },
+        {
+          "nutrient": "energy",
+          "metric": "dataset_pmae",
+          "lo": -0.3407662250242797,
+          "hi": 1.1543921994811126,
+          "below_zero": false
+        },
+        {
+          "nutrient": "energy",
+          "metric": "plate_pmae",
+          "lo": -1.331040692675204,
+          "hi": 2.423676902406461,
+          "below_zero": false
+        },
+        {
+          "nutrient": "fat",
+          "metric": "mae",
+          "lo": 0.05775249252760036,
+          "hi": 0.3891829163839039,
+          "below_zero": false
+        },
+        {
+          "nutrient": "fat",
+          "metric": "dataset_pmae",
+          "lo": 0.4486229883415094,
+          "hi": 2.988908413952247,
+          "below_zero": false
+        },
+        {
+          "nutrient": "fat",
+          "metric": "plate_pmae",
+          "lo": 5.374075325632571,
+          "hi": 30.816629740689724,
+          "below_zero": false
+        },
+        {
+          "nutrient": "carb",
+          "metric": "mae",
+          "lo": 0.6055911981507891,
+          "hi": 1.04557737045896,
+          "below_zero": false
+        },
+        {
+          "nutrient": "carb",
+          "metric": "dataset_pmae",
+          "lo": 3.1147054271274297,
+          "hi": 5.286012258676168,
+          "below_zero": false
+        },
+        {
+          "nutrient": "carb",
+          "metric": "plate_pmae",
+          "lo": 3.8794667818251365,
+          "hi": 18.947152531847436,
+          "below_zero": false
+        },
+        {
+          "nutrient": "protein",
+          "metric": "mae",
+          "lo": -0.02210274159605654,
+          "hi": 0.5048361463869169,
+          "below_zero": false
+        },
+        {
+          "nutrient": "protein",
+          "metric": "dataset_pmae",
+          "lo": -0.12615462961183715,
+          "hi": 2.962187634892731,
+          "below_zero": false
+        },
+        {
+          "nutrient": "protein",
+          "metric": "plate_pmae",
+          "lo": 5.085611653642009,
+          "hi": 12.722641416309118,
+          "below_zero": false
+        }
+      ],
+      "n_below_zero": 0,
+      "n_intervals": 12,
+      "failures": [
+        {
+          "nutrient": "energy",
+          "metric": "mae",
+          "lo": -0.8767638716589559,
+          "hi": 2.9166137240929983,
+          "below_zero": false
+        },
+        {
+          "nutrient": "energy",
+          "metric": "dataset_pmae",
+          "lo": -0.3407662250242797,
+          "hi": 1.1543921994811126,
+          "below_zero": false
+        },
+        {
+          "nutrient": "energy",
+          "metric": "plate_pmae",
+          "lo": -1.331040692675204,
+          "hi": 2.423676902406461,
+          "below_zero": false
+        },
+        {
+          "nutrient": "fat",
+          "metric": "mae",
+          "lo": 0.05775249252760036,
+          "hi": 0.3891829163839039,
+          "below_zero": false
+        },
+        {
+          "nutrient": "fat",
+          "metric": "dataset_pmae",
+          "lo": 0.4486229883415094,
+          "hi": 2.988908413952247,
+          "below_zero": false
+        },
+        {
+          "nutrient": "fat",
+          "metric": "plate_pmae",
+          "lo": 5.374075325632571,
+          "hi": 30.816629740689724,
+          "below_zero": false
+        },
+        {
+          "nutrient": "carb",
+          "metric": "mae",
+          "lo": 0.6055911981507891,
+          "hi": 1.04557737045896,
+          "below_zero": false
+        },
+        {
+          "nutrient": "carb",
+          "metric": "dataset_pmae",
+          "lo": 3.1147054271274297,
+          "hi": 5.286012258676168,
+          "below_zero": false
+        },
+        {
+          "nutrient": "carb",
+          "metric": "plate_pmae",
+          "lo": 3.8794667818251365,
+          "hi": 18.947152531847436,
+          "below_zero": false
+        },
+        {
+          "nutrient": "protein",
+          "metric": "mae",
+          "lo": -0.02210274159605654,
+          "hi": 0.5048361463869169,
+          "below_zero": false
+        },
+        {
+          "nutrient": "protein",
+          "metric": "dataset_pmae",
+          "lo": -0.12615462961183715,
+          "hi": 2.962187634892731,
+          "below_zero": false
+        },
+        {
+          "nutrient": "protein",
+          "metric": "plate_pmae",
+          "lo": 5.085611653642009,
+          "hi": 12.722641416309118,
+          "below_zero": false
+        }
+      ],
+      "pass": false
+    },
+    "pass": false,
+    "verdict": "q1_fail_stop_wait_triste"
+  },
+  "q2": {
+    "gates": [
+      {
+        "comparator": "b3 - b2a",
+        "intervals": [
+          {
+            "nutrient": "energy",
+            "metric": "mae",
+            "lo": -2.0516120986570274,
+            "hi": 1.6905351740370569,
+            "below_zero": false
+          },
+          {
+            "nutrient": "energy",
+            "metric": "dataset_pmae",
+            "lo": -0.769997343048114,
+            "hi": 0.6675470715859013,
+            "below_zero": false
+          },
+          {
+            "nutrient": "energy",
+            "metric": "plate_pmae",
+            "lo": -1.378857697075601,
+            "hi": 2.498275659279105,
+            "below_zero": false
+          },
+          {
+            "nutrient": "fat",
+            "metric": "mae",
+            "lo": -0.050080626137713045,
+            "hi": 0.23184850014878458,
+            "below_zero": false
+          },
+          {
+            "nutrient": "fat",
+            "metric": "dataset_pmae",
+            "lo": -0.39211031616438063,
+            "hi": 1.7853600446443858,
+            "below_zero": false
+          },
+          {
+            "nutrient": "fat",
+            "metric": "plate_pmae",
+            "lo": 6.929139728003857,
+            "hi": 32.75980443887187,
+            "below_zero": false
+          },
+          {
+            "nutrient": "carb",
+            "metric": "mae",
+            "lo": 0.33077129790250825,
+            "hi": 0.6789187220453345,
+            "below_zero": false
+          },
+          {
+            "nutrient": "carb",
+            "metric": "dataset_pmae",
+            "lo": 1.6865910163910254,
+            "hi": 3.4628557454670794,
+            "below_zero": false
+          },
+          {
+            "nutrient": "carb",
+            "metric": "plate_pmae",
+            "lo": 5.595333699641728,
+            "hi": 16.844689224231885,
+            "below_zero": false
+          },
+          {
+            "nutrient": "protein",
+            "metric": "mae",
+            "lo": 0.0648200511803327,
+            "hi": 0.5197154216856158,
+            "below_zero": false
+          },
+          {
+            "nutrient": "protein",
+            "metric": "dataset_pmae",
+            "lo": 0.36880304562236027,
+            "hi": 3.0017658743308444,
+            "below_zero": false
+          },
+          {
+            "nutrient": "protein",
+            "metric": "plate_pmae",
+            "lo": 4.495996589309427,
+            "hi": 10.765047095971434,
+            "below_zero": false
+          }
+        ],
+        "n_below_zero": 0,
+        "n_intervals": 12,
+        "failures": [
+          {
+            "nutrient": "energy",
+            "metric": "mae",
+            "lo": -2.0516120986570274,
+            "hi": 1.6905351740370569,
+            "below_zero": false
+          },
+          {
+            "nutrient": "energy",
+            "metric": "dataset_pmae",
+            "lo": -0.769997343048114,
+            "hi": 0.6675470715859013,
+            "below_zero": false
+          },
+          {
+            "nutrient": "energy",
+            "metric": "plate_pmae",
+            "lo": -1.378857697075601,
+            "hi": 2.498275659279105,
+            "below_zero": false
+          },
+          {
+            "nutrient": "fat",
+            "metric": "mae",
+            "lo": -0.050080626137713045,
+            "hi": 0.23184850014878458,
+            "below_zero": false
+          },
+          {
+            "nutrient": "fat",
+            "metric": "dataset_pmae",
+            "lo": -0.39211031616438063,
+            "hi": 1.7853600446443858,
+            "below_zero": false
+          },
+          {
+            "nutrient": "fat",
+            "metric": "plate_pmae",
+            "lo": 6.929139728003857,
+            "hi": 32.75980443887187,
+            "below_zero": false
+          },
+          {
+            "nutrient": "carb",
+            "metric": "mae",
+            "lo": 0.33077129790250825,
+            "hi": 0.6789187220453345,
+            "below_zero": false
+          },
+          {
+            "nutrient": "carb",
+            "metric": "dataset_pmae",
+            "lo": 1.6865910163910254,
+            "hi": 3.4628557454670794,
+            "below_zero": false
+          },
+          {
+            "nutrient": "carb",
+            "metric": "plate_pmae",
+            "lo": 5.595333699641728,
+            "hi": 16.844689224231885,
+            "below_zero": false
+          },
+          {
+            "nutrient": "protein",
+            "metric": "mae",
+            "lo": 0.0648200511803327,
+            "hi": 0.5197154216856158,
+            "below_zero": false
+          },
+          {
+            "nutrient": "protein",
+            "metric": "dataset_pmae",
+            "lo": 0.36880304562236027,
+            "hi": 3.0017658743308444,
+            "below_zero": false
+          },
+          {
+            "nutrient": "protein",
+            "metric": "plate_pmae",
+            "lo": 4.495996589309427,
+            "hi": 10.765047095971434,
+            "below_zero": false
+          }
+        ],
+        "pass": false
+      },
+      {
+        "comparator": "b3 - b2b",
+        "intervals": [
+          {
+            "nutrient": "energy",
+            "metric": "mae",
+            "lo": -1.5363570521196206,
+            "hi": 1.9147346085071546,
+            "below_zero": false
+          },
+          {
+            "nutrient": "energy",
+            "metric": "dataset_pmae",
+            "lo": -0.6096884611811277,
+            "hi": 0.7369505695628048,
+            "below_zero": false
+          },
+          {
+            "nutrient": "energy",
+            "metric": "plate_pmae",
+            "lo": -0.6708624294419977,
+            "hi": 2.3183721379897326,
+            "below_zero": false
+          },
+          {
+            "nutrient": "fat",
+            "metric": "mae",
+            "lo": -0.3540233536784609,
+            "hi": -0.09038688759590474,
+            "below_zero": true
+          },
+          {
+            "nutrient": "fat",
+            "metric": "dataset_pmae",
+            "lo": -2.760059381439224,
+            "hi": -0.7201682822612822,
+            "below_zero": true
+          },
+          {
+            "nutrient": "fat",
+            "metric": "plate_pmae",
+            "lo": -13.379220712907125,
+            "hi": 13.740392010879424,
+            "below_zero": false
+          },
+          {
+            "nutrient": "carb",
+            "metric": "mae",
+            "lo": 0.04167958552640509,
+            "hi": 0.35569209170305477,
+            "below_zero": false
+          },
+          {
+            "nutrient": "carb",
+            "metric": "dataset_pmae",
+            "lo": 0.2115405369856263,
+            "hi": 1.8092269318309533,
+            "below_zero": false
+          },
+          {
+            "nutrient": "carb",
+            "metric": "plate_pmae",
+            "lo": -4.331492299329264,
+            "hi": 5.3027772966052975,
+            "below_zero": false
+          },
+          {
+            "nutrient": "protein",
+            "metric": "mae",
+            "lo": -0.06223452222074006,
+            "hi": 0.2382076429222901,
+            "below_zero": false
+          },
+          {
+            "nutrient": "protein",
+            "metric": "dataset_pmae",
+            "lo": -0.3543799542903237,
+            "hi": 1.352171920511941,
+            "below_zero": false
+          },
+          {
+            "nutrient": "protein",
+            "metric": "plate_pmae",
+            "lo": -1.4417159170355487,
+            "hi": 4.331822523662121,
+            "below_zero": false
+          }
+        ],
+        "n_below_zero": 2,
+        "n_intervals": 12,
+        "failures": [
+          {
+            "nutrient": "energy",
+            "metric": "mae",
+            "lo": -1.5363570521196206,
+            "hi": 1.9147346085071546,
+            "below_zero": false
+          },
+          {
+            "nutrient": "energy",
+            "metric": "dataset_pmae",
+            "lo": -0.6096884611811277,
+            "hi": 0.7369505695628048,
+            "below_zero": false
+          },
+          {
+            "nutrient": "energy",
+            "metric": "plate_pmae",
+            "lo": -0.6708624294419977,
+            "hi": 2.3183721379897326,
+            "below_zero": false
+          },
+          {
+            "nutrient": "fat",
+            "metric": "plate_pmae",
+            "lo": -13.379220712907125,
+            "hi": 13.740392010879424,
+            "below_zero": false
+          },
+          {
+            "nutrient": "carb",
+            "metric": "mae",
+            "lo": 0.04167958552640509,
+            "hi": 0.35569209170305477,
+            "below_zero": false
+          },
+          {
+            "nutrient": "carb",
+            "metric": "dataset_pmae",
+            "lo": 0.2115405369856263,
+            "hi": 1.8092269318309533,
+            "below_zero": false
+          },
+          {
+            "nutrient": "carb",
+            "metric": "plate_pmae",
+            "lo": -4.331492299329264,
+            "hi": 5.3027772966052975,
+            "below_zero": false
+          },
+          {
+            "nutrient": "protein",
+            "metric": "mae",
+            "lo": -0.06223452222074006,
+            "hi": 0.2382076429222901,
+            "below_zero": false
+          },
+          {
+            "nutrient": "protein",
+            "metric": "dataset_pmae",
+            "lo": -0.3543799542903237,
+            "hi": 1.352171920511941,
+            "below_zero": false
+          },
+          {
+            "nutrient": "protein",
+            "metric": "plate_pmae",
+            "lo": -1.4417159170355487,
+            "hi": 4.331822523662121,
+            "below_zero": false
+          }
+        ],
+        "pass": false
+      }
+    ],
+    "pass": false,
+    "verdict": "q2_fail_stop_wait_triste"
+  },
+  "overall": {
+    "q1": "q1_fail_stop_wait_triste",
+    "q2": "q2_fail_stop_wait_triste",
+    "both_pass": false,
+    "stops_here": true,
+    "next_step": "Both questions stop here either way. A pass does not unlock the external test, an efficiency claim, or the retired v1 modules; those need a new docs/STATUS.md and Triste's decision."
+  },
+  "absolute_gate": "none on the student step",
+  "ema_weights": true,
+  "holdout_reads": 1,
+  "holdout_evaluated_once": true,
+  "checkpoints": {
+    "b0": {
+      "path": "outputs/student_checkpoints/b0.pt",
+      "sha256": "939a875dcb80c0c1c0e2caf5250d98e243d3551dbf90dacffcb823a780926c2c"
+    },
+    "b2a": {
+      "path": "outputs/student_checkpoints/b2a.pt",
+      "sha256": "ac92831e039a69ff929979b221a63518583de244fca86f2af0c8e74ee3c66205"
+    },
+    "b2b": {
+      "path": "outputs/student_checkpoints/b2b.pt",
+      "sha256": "a3c36a9d09c087b7b4e542b48d05856a70af66530d9c5a0cf50caf474f8e0000"
+    },
+    "b3": {
+      "path": "outputs/student_checkpoints/b3.pt",
+      "sha256": "e7f1ee0bc66109e1b9ea78854fcddc3e175db5809baf500ac52cd8df04af9833"
+    }
+  }
+}

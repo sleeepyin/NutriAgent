@@ -76,7 +76,8 @@ def _save(path: Path, payload: dict) -> None:
     temporary.replace(path)
 
 
-def _check_output(kind: str, output: dict) -> None:
+def _check_output(kind: str, output: dict, training: bool) -> None:
+    """Shape and identity checks. The aux head is a train-time-only branch."""
     mass = output["mass"]
     density = output["density"]
     if mass.ndim != 2 or density.shape != (mass.shape[0], 4):
@@ -94,9 +95,12 @@ def _check_output(kind: str, output: dict) -> None:
         raise RuntimeError("student energy density left the residual Atwater formula")
     if mass.shape[1] != 1:
         raise RuntimeError("student mass must be one column")
-    wants_aux = kind in (sp.B2B, sp.B3)
+    carries_head = kind in (sp.B2B, sp.B3)
+    if carries_head and not training and "aux_logits" in output:
+        raise RuntimeError(f"{kind} must drop the aux head at test time")
+    wants_aux = carries_head and training
     if wants_aux != ("aux_logits" in output):
-        raise RuntimeError(f"{kind} aux head presence is wrong")
+        raise RuntimeError(f"{kind} aux head presence is wrong for training={training}")
 
 
 def build_for(kind: str, config: dict, pretrained: bool):
@@ -184,7 +188,7 @@ def train_student(
             rgb = batch["rgb"].to(device, non_blocking=True)
             output = model(rgb)
             if not checked:
-                _check_output(kind, output)
+                _check_output(kind, output, training=True)
                 checked = True
             target = {
                 "mass_t": batch["mass_t"].to(device, non_blocking=True),
@@ -280,7 +284,7 @@ def predict_student(
     for batch in loader:
         assert_no_forbidden_inputs(batch)
         output = model(batch["rgb"].to(device, non_blocking=True))
-        _check_output(kind, output)
+        _check_output(kind, output, training=False)
         dish_ids.extend(batch["dish_id"])
         groups.extend(batch["group_id"])
         yhat.append(output["yhat"].detach().cpu().numpy())
